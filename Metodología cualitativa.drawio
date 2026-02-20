@@ -1,0 +1,73 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:147.0) Gecko/20100101 Firefox/147.0" version="29.5.1">
+  <diagram name="Página-1" id="hGDTFcp_zh68AR-Cnjlj">
+    <mxGraphModel dx="1869" dy="563" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="rzfRwBFow5_tYNFeNqHg-3" edge="1" parent="1" source="rzfRwBFow5_tYNFeNqHg-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="rzfRwBFow5_tYNFeNqHg-2" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-50" y="130" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rzfRwBFow5_tYNFeNqHg-7" edge="1" parent="1" source="rzfRwBFow5_tYNFeNqHg-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="rzfRwBFow5_tYNFeNqHg-6" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rzfRwBFow5_tYNFeNqHg-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=16;fontFamily=Comic Sans MS;arcSize=23;align=center;spacingLeft=-13;" value="&lt;div id=&quot;WACViewPanel_ClipboardElement&quot; class=&quot;WACEditing EditMode EditingSurfaceBody FireFox WACViewPanel_DisableLegacyKeyCodeAndCharCode usehover&quot; spellcheck=&quot;false&quot; style=&quot;overflow: hidden; visibility: visible; direction: ltr;&quot; tabindex=&quot;0&quot;&gt;&lt;div class=&quot;SCXW264554384 BCX2&quot;&gt;&lt;div class=&quot;ListContainerWrapper SCXW264554384 BCX2&quot;&gt;&lt;ol class=&quot;NumberListStyle1 SCXW264554384 BCX2&quot; role=&quot;list&quot; start=&quot;3&quot;&gt;&lt;li style=&quot;display: block; margin-left: 0px; vertical-align: baseline; direction: ltr;&quot; aria-setsize=&quot;-1&quot; data-leveltext=&quot;%1.%2.&quot; data-font=&quot;&quot; data-listid=&quot;3&quot; data-list-defn-props=&quot;{&amp;quot;335551500&amp;quot;:4485828,&amp;quot;335552541&amp;quot;:0,&amp;quot;335559685&amp;quot;:720,&amp;quot;335559991&amp;quot;:720,&amp;quot;469769242&amp;quot;:[65533,0],&amp;quot;469777803&amp;quot;:&amp;quot;left&amp;quot;,&amp;quot;469777804&amp;quot;:&amp;quot;%1.%2.&amp;quot;,&amp;quot;469777815&amp;quot;:&amp;quot;multilevel&amp;quot;,&amp;quot;469778510&amp;quot;:&amp;quot;default&amp;quot;}&quot; data-aria-posinset=&quot;3&quot; data-aria-level=&quot;2&quot; role=&quot;listitem&quot; class=&quot;OutlineElement Ltr SCXW264554384 BCX2&quot;&gt;&lt;p class=&quot;Paragraph SCXW264554384 BCX2&quot; role=&quot;heading&quot; aria-level=&quot;2&quot; style=&quot;font-weight: normal; font-style: normal; vertical-align: baseline; background-color: transparent; color: rgb(68, 114, 196); padding-left: 0px; padding-right: 0px; text-indent: 0px;&quot;&gt;&lt;span style=&quot;color: rgb(68, 114, 196); line-height: 21.85px;&quot; data-contrast=&quot;none&quot; lang=&quot;ES-CO&quot; class=&quot;TextRun SCXW264554384 BCX2&quot;&gt;&lt;span class=&quot;NormalTextRun SCXW264554384 BCX2&quot; data-ccp-parastyle=&quot;heading 2&quot;&gt;Metodología general cualitativa&lt;/span&gt;&lt;span class=&quot;NormalTextRun SCXW264554384 BCX2&quot; data-ccp-parastyle=&quot;heading 2&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/span&gt;&lt;span class=&quot;EOP SCXW264554384 BCX2&quot; style=&quot;line-height: 21.85px; color: rgb(68, 114, 196);&quot; data-ccp-props=&quot;{&amp;quot;134245418&amp;quot;:true,&amp;quot;134245529&amp;quot;:true,&amp;quot;201341983&amp;quot;:0,&amp;quot;335551550&amp;quot;:6,&amp;quot;335551620&amp;quot;:6,&amp;quot;335559738&amp;quot;:160,&amp;quot;335559739&amp;quot;:120,&amp;quot;335559740&amp;quot;:276}&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;&lt;/li&gt;&lt;/ol&gt;&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="170" x="-290" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="rzfRwBFow5_tYNFeNqHg-5" edge="1" parent="1" source="rzfRwBFow5_tYNFeNqHg-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="rzfRwBFow5_tYNFeNqHg-4" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rzfRwBFow5_tYNFeNqHg-2" parent="1" style="whiteSpace=wrap;html=1;rounded=1;" value="&lt;div&gt;Enfoque&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="30" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="rzfRwBFow5_tYNFeNqHg-4" parent="1" style="whiteSpace=wrap;html=1;rounded=1;" value="Multinivel" vertex="1">
+          <mxGeometry height="60" width="120" x="230" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="rzfRwBFow5_tYNFeNqHg-9" edge="1" parent="1" source="rzfRwBFow5_tYNFeNqHg-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="rzfRwBFow5_tYNFeNqHg-8" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rzfRwBFow5_tYNFeNqHg-11" edge="1" parent="1" source="rzfRwBFow5_tYNFeNqHg-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="rzfRwBFow5_tYNFeNqHg-10" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rzfRwBFow5_tYNFeNqHg-6" parent="1" style="whiteSpace=wrap;html=1;fontFamily=Comic Sans MS;rounded=1;arcSize=23;spacingLeft=0;" value="Modelos analíticos" vertex="1">
+          <mxGeometry height="60" width="120" x="20" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="rzfRwBFow5_tYNFeNqHg-14" edge="1" parent="1" source="rzfRwBFow5_tYNFeNqHg-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="rzfRwBFow5_tYNFeNqHg-13" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rzfRwBFow5_tYNFeNqHg-20" edge="1" parent="1" source="rzfRwBFow5_tYNFeNqHg-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="470" y="240" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rzfRwBFow5_tYNFeNqHg-8" parent="1" style="whiteSpace=wrap;html=1;fontFamily=Comic Sans MS;rounded=1;arcSize=23;spacingLeft=0;fontSize=12;" value="&lt;div&gt;Evaluación basada en teoría (Eva. Procesos)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="160" x="190" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="rzfRwBFow5_tYNFeNqHg-10" parent="1" style="whiteSpace=wrap;html=1;fontFamily=Comic Sans MS;rounded=1;arcSize=23;spacingLeft=0;" value="Trayectorias judiciales&amp;nbsp;&lt;br&gt;(Eva. Resultados)" vertex="1">
+          <mxGeometry height="60" width="170" x="190" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="rzfRwBFow5_tYNFeNqHg-16" edge="1" parent="1" source="rzfRwBFow5_tYNFeNqHg-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="rzfRwBFow5_tYNFeNqHg-15" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rzfRwBFow5_tYNFeNqHg-13" parent="1" style="whiteSpace=wrap;html=1;fontFamily=Comic Sans MS;rounded=1;arcSize=23;spacingLeft=0;" value="¿Qué permite?" vertex="1">
+          <mxGeometry height="60" width="120" x="470" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="rzfRwBFow5_tYNFeNqHg-15" parent="1" style="whiteSpace=wrap;html=1;fontFamily=Comic Sans MS;rounded=1;arcSize=23;spacingLeft=0;" value="Identificar la teoría de cambio" vertex="1">
+          <mxGeometry height="60" width="120" x="670" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="rzfRwBFow5_tYNFeNqHg-23" edge="1" parent="1" source="rzfRwBFow5_tYNFeNqHg-21" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="rzfRwBFow5_tYNFeNqHg-22" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rzfRwBFow5_tYNFeNqHg-21" parent="1" style="whiteSpace=wrap;html=1;fontFamily=Comic Sans MS;rounded=1;arcSize=23;spacingLeft=0;" value="&amp;nbsp; &amp;nbsp; ¿Qué pretende?&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="470" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="rzfRwBFow5_tYNFeNqHg-22" parent="1" style="whiteSpace=wrap;html=1;fontFamily=Comic Sans MS;rounded=1;arcSize=23;spacingLeft=0;fontStyle=0;fontColor=default;" value="&lt;span style=&quot;font-size:11.0pt;line-height:107%;&amp;lt;br/&amp;gt;font-family:Montserrat;mso-fareast-font-family:Montserrat;mso-bidi-font-family:&amp;lt;br/&amp;gt;Montserrat;mso-ansi-language:ES-CO;mso-fareast-language:EN-US;mso-bidi-language:&amp;lt;br/&amp;gt;AR-SA&quot;&gt;analizar procesos intermedios y cómo se articulan para producir los&lt;br&gt;efectos esperados&lt;/span&gt;" vertex="1">
+          <mxGeometry height="80" width="200" x="670" y="200" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
